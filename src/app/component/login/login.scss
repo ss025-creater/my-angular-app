@@ -1,0 +1,106 @@
+.page{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#1f4037,#99f2c8);
+font-family: 'Segoe UI',sans-serif;
+}
+
+.login-container{
+
+width:350px;
+padding:40px;
+border-radius:15px;
+
+background:rgba(255,255,255,0.15);
+backdrop-filter: blur(10px);
+
+box-shadow:0 8px 30px rgba(0,0,0,0.3);
+color:white;
+}
+
+.logo{
+text-align:center;
+margin-bottom:30px;
+}
+
+.logo h1{
+margin:0;
+font-weight:600;
+}
+
+.logo p{
+opacity:0.8;
+font-size:14px;
+}
+
+.field{
+position:relative;
+margin-bottom:25px;
+}
+
+.field input{
+
+width:100%;
+padding:12px;
+border:none;
+border-bottom:2px solid rgba(255,255,255,0.5);
+background:transparent;
+color:white;
+font-size:14px;
+}
+
+.field input:focus{
+outline:none;
+border-bottom:2px solid white;
+}
+
+.field label{
+
+position:absolute;
+top:12px;
+left:0;
+font-size:14px;
+opacity:0.7;
+transition:0.3s;
+}
+
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label{
+
+top:-10px;
+font-size:11px;
+opacity:1;
+}
+
+.password-field{
+position:relative;
+}
+
+.eye{
+position:absolute;
+right:0;
+top:10px;
+cursor:pointer;
+}
+
+.login-btn{
+
+width:150px;
+margin:0 auto;
+padding:12px;
+border:none;
+border-radius:6px;
+background:rgb(181, 176, 127);
+color:#1f4037;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+display:block;
+}
+
+.login-btn:hover{
+transform:translateY(-2px);
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}

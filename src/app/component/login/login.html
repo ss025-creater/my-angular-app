@@ -1,0 +1,49 @@
+<div class="page">
+
+  <div class="login-container">
+
+    <div class="logo">
+      <h1>MyApp</h1>
+      <p>Welcome back 👋</p>
+    </div>
+
+    <form (submit)="login()" #loginForm="ngForm">
+
+      <div class="field">
+        <input
+        type="text"
+        name="username"
+        [(ngModel)]="username"
+        required
+        placeholder=" "
+        />
+        <label>Username</label>
+      </div>
+
+      <div class="field password-field">
+
+        <input
+        [type]="showPassword ? 'text' : 'password'"
+        name="password"
+        [(ngModel)]="password"
+        required
+        placeholder=" "
+        />
+
+        <label>Password</label>
+
+        <span class="eye" (click)="togglePassword()">
+          👁
+        </span>
+
+      </div>
+
+      <button class="login-btn">
+        Login
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
